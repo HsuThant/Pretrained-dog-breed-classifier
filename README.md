@@ -1,4 +1,4 @@
-# pretrained-dog-breed-classifier
+# Pretrained-dog-breed-classifier
 
 # Using a Pre-trained Image Classifier to Identify Dog Breeds
 
