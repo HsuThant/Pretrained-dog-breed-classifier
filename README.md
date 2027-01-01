@@ -2,7 +2,7 @@
 
 # Using a Pre-trained Image Classifier to Identify Dog Breeds
 
-A Python project from Udacity that uses pre-trained Convolutional Neural Network (CNN) architectures (**AlexNet**, **VGG**, and **ResNet**) via ImageNet to classify images for a citywide dog show registration system.
+A Python project completed on **Udacity** as part of the **AWS AI & ML Scholarship Program**. It uses pre-trained Convolutional Neural Network (CNN) architectures (**AlexNet**, **VGG**, and **ResNet**) via ImageNet to classify images for a citywide dog show registration system.
 
 ## Project Overview
 
@@ -15,10 +15,10 @@ Participants registering for the dog show submit a photo along with their pet's 
 
 - **Image Label Extraction:** Parses true dog breed labels from image filenames.
 - **Pre-trained Model Evaluation:** Runs `classifier.py` with three CNN architectures: `alexnet`, `vgg`, and `resnet`.
-- **Accuracy Comparison:** Measures the percentage of correctly classified dogs, non-dogs, and specific dog breeds (including visually similar breeds like *Great Pyrenees / Kuvasz*, *German Shepherd / Malinois*, and *Beagle / Walker Hound*).
+- **Accuracy Comparison:** Measures the percentage of correctly classified dogs, non-dogs, and specific dog breeds (including visually similar breeds like Great Pyrenees / Kuvasz, German Shepherd / Malinois, and Beagle / Walker Hound).
 - **Performance Timing:** Records total runtime to analyze the trade-off between speed and accuracy.
 
-## How to run it
+## How to Run It
 
 Install the required packages first:
 
