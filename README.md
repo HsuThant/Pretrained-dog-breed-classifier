@@ -18,9 +18,9 @@ Participants registering for the dog show submit a photo along with their pet's 
 - **Accuracy Comparison:** Measures the percentage of correctly classified dogs, non-dogs, and specific dog breeds (including visually similar breeds like *Great Pyrenees / Kuvasz*, *German Shepherd / Malinois*, and *Beagle / Walker Hound*).
 - **Performance Timing:** Records total runtime to analyze the trade-off between speed and accuracy.
 
-## How to Run
+## How to run it
 
-1. Make sure you have **Python 3** and **PyTorch / torchvision** (plus **Pillow**) installed.
-2. Run the classification script from the project folder:
-   ```bash
-   python check_images.py --dir pet_images/ --arch vgg --dogfile dognames.txt
+Install the required packages first:
+
+```bash
+pip install torch torchvision pillow
